@@ -53,3 +53,14 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Project binaries (no extension, so the patterns above miss them)
+/library
+/Smart_Library
+
+# Save files (runtime data, not code)
+Library.savefile
+.Library_temp.savefile
+Library.savefile.largesample
+Library.savefile.smallsample
+
