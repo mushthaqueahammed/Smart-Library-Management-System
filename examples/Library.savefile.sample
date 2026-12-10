@@ -1,0 +1,950 @@
+107
+B101
+C Programming
+Kernighan & Ritchie
+6
+0
+1
+V25CS24A09
+B102
+Data Structures
+Mark Allen Weiss
+2
+0
+2
+V25CS24A04
+V25CS22A24
+B103
+Algorithms
+Thomas Cormen
+5
+0
+4
+V25CS02A01
+V25CS03A07
+V25CS08A17
+V25CS20A01
+B104
+Operating Systems
+Silberschatz
+5
+1
+0
+B105
+Database Systems
+Elmasri & Navathe
+8
+8
+0
+B106
+Computer Networks
+Andrew Tanenbaum
+4
+4
+0
+B107
+Python Programming
+Eric Matthes
+0
+0
+1
+V25CS23A14
+B108
+Java Programming
+Herbert Schildt
+3
+2
+2
+V25CS04A03
+V25CS13A04
+B109
+Embedded Systems
+Raj Kamal
+3
+2
+0
+B110
+Digital Electronics
+Morris Mano
+10
+0
+4
+V25CS18A04
+V25CS30A13
+V25CS03A18
+V25CS10A27
+B111
+Artificial Intelligence
+Stuart Russell
+6
+4
+0
+B112
+Machine Learning
+Tom Mitchell
+3
+1
+0
+B113
+Cyber Security
+William Stallings
+0
+0
+1
+V25CS25A10
+B114
+Compiler Design
+Alfred Aho
+1
+0
+1
+V25CS13A09
+B115
+Theory of Computation
+Michael Sipser
+4
+2
+2
+V25CS07A22
+V25CS09A23
+B116
+Discrete Mathematics
+Kenneth Rosen
+6
+5
+1
+V25CS18A24
+B117
+Linear Algebra
+Gilbert Strang
+2
+0
+4
+V25CS13A09
+V25CS30A21
+V25CS23A18
+V25CS08A22
+B118
+Calculus
+James Stewart
+3
+0
+2
+V25CS27A02
+V25CS26A11
+B119
+Physics
+David Halliday
+3
+2
+2
+V25CS07A21
+V25CS16A13
+B120
+Chemistry
+Raymond Chang
+6
+3
+1
+V25CS08A24
+B121
+Signals and Systems
+Alan Oppenheim
+5
+4
+0
+B122
+Control Systems
+Norman Nise
+5
+3
+0
+B123
+Power Electronics
+Muhammad Rashid
+3
+2
+1
+V25CS17A16
+B124
+Microprocessors
+Douglas Hall
+1
+0
+1
+V25CS05A21
+B125
+Microcontrollers
+John Wakerly
+1
+1
+0
+B126
+VLSI Design
+Alan Oppenheim
+3
+3
+0
+B127
+Digital Signal Processing
+Rafael Gonzalez
+4
+4
+0
+B128
+Image Processing
+Donald Hearn
+5
+0
+1
+V25CS22A29
+B129
+Computer Graphics
+Roger Pressman
+5
+2
+0
+B130
+Software Engineering
+Jon Duckett
+3
+0
+3
+V25CS14A06
+V25CS15A01
+V25CS24A29
+B131
+Web Development
+Thomas Connolly
+8
+4
+0
+B132
+Mobile App Development
+Andrew Ng
+10
+2
+0
+B133
+Cloud Computing
+Stuart Russell
+1
+1
+0
+B134
+Internet of Things
+Dan Jurafsky
+5
+4
+2
+V25CS25A06
+V25CS18A25
+B135
+Robotics
+Ian Goodfellow
+5
+0
+3
+V25CS16A01
+V25CS04A30
+V25CS12A29
+B136
+Mechatronics
+Richard Szeliski
+10
+4
+1
+V25CS29A19
+B137
+Thermodynamics
+Andreas Antonopoulos
+1
+0
+4
+V25CS27A03
+V25CS25A18
+V25CS25A05
+V25CS05A22
+B138
+Fluid Mechanics
+Bruce Schneier
+4
+4
+2
+V25CS07A30
+V25CS18A25
+B139
+Strength of Materials
+Andrew Hunt
+8
+3
+0
+B140
+Machine Design
+Tanenbaum & Bos
+3
+2
+0
+B141
+Electrical Machines
+Kai Hwang
+5
+3
+1
+V25CS03A11
+B142
+Power Systems
+Michael Nielsen
+0
+0
+1
+V25CS19A08
+B143
+Analog Electronics
+Arthur Lesk
+0
+0
+0
+B144
+Communication Systems
+Neil Campbell
+8
+0
+2
+V25CS03A29
+V25CS02A28
+B145
+Antenna Theory
+Douglas Montgomery
+3
+0
+2
+V25CS09A22
+V25CS16A07
+B146
+Radar Systems
+Sheldon Ross
+5
+1
+0
+B147
+Satellite Communication
+Steven Chapra
+5
+4
+0
+B148
+Data Mining
+N.D. Bhatt
+10
+7
+0
+B149
+Big Data Analytics
+R.S. Khurmi
+2
+0
+1
+V25CS22A14
+B150
+Natural Language Processing
+Theraja
+3
+3
+0
+B151
+Deep Learning
+Hughes
+8
+0
+1
+V25CS02A13
+B152
+Neural Networks
+Sedra & Smith
+8
+5
+0
+B153
+Computer Vision
+Simon Haykin
+1
+0
+2
+V25CS07A18
+V25CS15A05
+B154
+Blockchain Technology
+Balanis
+3
+1
+0
+B155
+Cryptography
+Skolnik
+2
+0
+4
+V25CS26A28
+V25CS28A18
+V25CS04A02
+V25CS21A18
+B156
+Network Security
+Pratt
+0
+0
+0
+B157
+Ethical Hacking
+Han & Kamber
+10
+3
+2
+V25CS16A07
+V25CS28A13
+B158
+Operating System Design
+Tom White
+0
+0
+1
+V25CS13A01
+B159
+Distributed Systems
+Christopher Manning
+3
+2
+0
+B160
+Parallel Computing
+Yann LeCun
+10
+7
+0
+B161
+Quantum Computing
+Simon Haykin
+8
+8
+0
+B162
+Bioinformatics
+N. Gregory Mankiw
+4
+1
+1
+V25CS02A19
+B163
+Computational Biology
+Cengel & Boles
+8
+8
+2
+V25CS02A02
+V25CS19A16
+B164
+Statistics
+Frank White
+5
+4
+1
+V25CS28A06
+B165
+Probability Theory
+R.S. Khurmi
+1
+0
+2
+V25CS13A04
+V25CS29A19
+B166
+Numerical Methods
+Khurmi & Gupta
+2
+2
+0
+B167
+Engineering Drawing
+Theraja
+5
+0
+4
+V25CS22A19
+V25CS19A17
+V25CS11A30
+V25CS09A07
+B168
+Workshop Technology
+Nagrath & Kothari
+6
+5
+0
+B169
+Environmental Science
+Sedra & Smith
+2
+1
+2
+V25CS15A11
+V25CS30A25
+B170
+Renewable Energy
+Lathi
+1
+0
+4
+V25CS20A19
+V25CS04A03
+V25CS18A07
+V25CS17A09
+B171
+Solar Power Systems
+Rappaport
+1
+1
+0
+B172
+Wind Energy
+Balanis
+2
+1
+0
+B173
+Automotive Engineering
+Skolnik
+4
+4
+0
+B174
+Aerospace Engineering
+Tom Clark
+5
+5
+0
+B175
+Structural Analysis
+Han & Kamber
+6
+6
+0
+B176
+Concrete Technology
+James Manyika
+6
+0
+2
+V25CS09A04
+V25CS29A04
+B177
+Geotechnical Engineering
+Christopher Manning
+8
+8
+2
+V25CS20A07
+V25CS23A11
+B178
+Surveying
+Kevin Murphy
+2
+2
+0
+B179
+Transportation Engineering
+Ian Goodfellow
+2
+2
+0
+B180
+Water Resources
+Richard Szeliski
+0
+0
+0
+B181
+Irrigation Engineering
+Satoshi Nakamoto
+6
+3
+0
+B182
+Genetic Engineering
+William Stallings
+0
+0
+0
+B183
+Microbiology
+Kevin Mitnick
+3
+1
+0
+B184
+Organic Chemistry
+Tanenbaum
+2
+0
+4
+V25CS18A23
+V25CS14A18
+V25CS01A04
+V25CS03A29
+B185
+Inorganic Chemistry
+Coulouris
+8
+2
+0
+B186
+Physical Chemistry
+Grama
+3
+1
+0
+B187
+Biochemistry
+Michael Nielsen
+0
+0
+2
+V25CS12A29
+V25CS30A26
+B188
+Pharmacology
+Arthur Lesk
+0
+0
+2
+V25CS07A22
+V25CS08A22
+B189
+Human Anatomy
+David Mount
+1
+1
+0
+B190
+Physiology
+Sheldon Ross
+3
+1
+0
+B191
+Pathology
+Steven Chapra
+2
+0
+2
+V25CS29A14
+V25CS01A06
+B192
+Electronics Circuits
+N.D. Bhatt
+8
+5
+0
+B193
+Digital Logic Design
+R.S. Khurmi
+3
+1
+0
+B194
+Computer Architecture
+Miller & Freund
+10
+1
+0
+B195
+System Programming
+Cengel
+0
+0
+3
+V25CS08A07
+V25CS27A30
+V25CS15A12
+B196
+Assembly Language
+Frank White
+2
+0
+2
+V25CS01A22
+V25CS07A13
+B197
+Object Oriented Programming
+R.S. Khurmi
+3
+2
+0
+B198
+Functional Programming
+Khurmi
+10
+4
+0
+B199
+Database Administration
+Theraja
+5
+3
+0
+B200
+Data Warehousing
+Nagrath
+5
+2
+0
+B201
+Information Retrieval
+Sedra
+1
+1
+2
+V25CS02A04
+V25CS20A14
+B202
+Human Computer Interaction
+Lathi
+3
+2
+0
+B203
+Game Development
+Rappaport
+5
+0
+4
+V25CS29A19
+V25CS07A09
+V25CS02A23
+V25CS14A01
+B204
+Augmented Reality
+Balanis
+5
+4
+0
+B205
+Virtual Reality
+Skolnik
+8
+3
+0
+B206
+3D Modelling
+Han
+1
+1
+0
+B207
+Animation Techniques
+James
+6
+6
+2
+V25CS17A10
+V25CS22A14
+200
+2026-12-10 17:45:00 PM :|V25CS11A13|ADDED TO QUEUE|Distributed Systems|
+2026-12-10 17:13:00 PM :|V25CS05A22|ISSUED FROM QUEUE|Computer Graphics|
+2026-12-10 16:33:00 PM :|V25CS22A10|BOOK ISSUE|Computer Graphics|
+2026-12-10 15:33:00 PM :|V25CS03A13|ADDED TO QUEUE|Assembly Language|
+2026-12-10 15:30:00 PM :|V25CS01A12|ADDED TO QUEUE|Object Oriented Programming|
+2026-12-10 14:55:00 PM :|V25CS21A11|BOOK RETURN|Ethical Hacking|
+2026-12-10 13:48:00 PM :|V25CS24A26|ISSUED FROM QUEUE|Software Engineering|
+2026-12-10 13:35:00 PM :|V25CS01A17|BOOK RETURN|Artificial Intelligence|
+2026-12-10 13:25:00 PM :|V25CS18A27|BOOK ISSUE|Strength of Materials|
+2026-12-10 12:49:00 PM :|V25CS17A13|ISSUED FROM QUEUE|Ethical Hacking|
+2026-12-10 12:27:00 PM :|V25CS04A18|BOOK RETURN|Microbiology|
+2026-12-10 12:20:00 PM :|V25CS20A16|BOOK RETURN|Java Programming|
+2026-12-10 11:48:00 AM :|V25CS25A21|BOOK ISSUE|Power Electronics|
+2026-12-10 11:21:00 AM :|V25CS03A19|BOOK RETURN|Antenna Theory|
+2026-12-10 11:14:00 AM :|V25CS15A21|ADDED TO QUEUE|Distributed Systems|
+2026-12-10 10:49:00 AM :|V25CS27A06|ADDED TO QUEUE|Compiler Design|
+2026-12-10 10:28:00 AM :|V25CS17A08|BOOK ISSUE|Computer Architecture|
+2026-12-10 09:59:00 AM :|V25CS10A19|ISSUED FROM QUEUE|Deep Learning|
+2026-12-10 09:56:00 AM :|V25CS14A24|ADDED TO QUEUE|Surveying|
+2026-12-10 09:50:00 AM :|V25CS21A21|ADDED TO QUEUE|Embedded Systems|
+2026-12-10 09:43:00 AM :|V25CS03A09|ISSUED FROM QUEUE|Inorganic Chemistry|
+2026-12-09 17:22:00 PM :|V25CS14A24|ADDED TO QUEUE|Radar Systems|
+2026-12-09 17:21:00 PM :|V25CS22A04|ISSUED FROM QUEUE|Radar Systems|
+2026-12-09 17:02:00 PM :|V25CS22A11|BOOK RETURN|Geotechnical Engineering|
+2026-12-09 16:40:00 PM :|V25CS08A09|ISSUED FROM QUEUE|Digital Electronics|
+2026-12-09 16:29:00 PM :|V25CS14A27|ADDED TO QUEUE|Power Systems|
+2026-12-09 16:26:00 PM :|V25CS02A07|ADDED TO QUEUE|Water Resources|
+2026-12-09 15:53:00 PM :|V25CS30A18|ISSUED FROM QUEUE|Signals and Systems|
+2026-12-09 15:42:00 PM :|V25CS12A03|ADDED TO QUEUE|Data Structures|
+2026-12-09 15:41:00 PM :|V25CS26A11|BOOK RETURN|Physical Chemistry|
+2026-12-09 15:36:00 PM :|V25CS22A26|BOOK RETURN|Control Systems|
+2026-12-09 15:20:00 PM :|V25CS21A23|ISSUED FROM QUEUE|Renewable Energy|
+2026-12-09 15:06:00 PM :|V25CS26A23|BOOK ISSUE|Organic Chemistry|
+2026-12-09 14:04:00 PM :|V25CS13A28|BOOK ISSUE|Network Security|
+2026-12-09 13:53:00 PM :|V25CS06A09|ISSUED FROM QUEUE|Augmented Reality|
+2026-12-09 13:29:00 PM :|V25CS21A01|BOOK ISSUE|Bioinformatics|
+2026-12-09 12:58:00 PM :|V25CS28A04|ISSUED FROM QUEUE|Calculus|
+2026-12-09 12:37:00 PM :|V25CS07A27|BOOK RETURN|Analog Electronics|
+2026-12-09 12:27:00 PM :|V25CS15A29|BOOK RETURN|Computer Vision|
+2026-12-09 12:19:00 PM :|V25CS26A26|ISSUED FROM QUEUE|Animation Techniques|
+2026-12-09 11:24:00 AM :|V25CS07A30|BOOK RETURN|Embedded Systems|
+2026-12-09 11:17:00 AM :|V25CS02A02|ADDED TO QUEUE|Physiology|
+2026-12-09 11:04:00 AM :|V25CS15A12|ADDED TO QUEUE|Genetic Engineering|
+2026-12-09 10:45:00 AM :|V25CS28A17|BOOK ISSUE|Thermodynamics|
+2026-12-09 10:41:00 AM :|V25CS22A14|ADDED TO QUEUE|Algorithms|
+2026-12-09 10:22:00 AM :|V25CS14A04|ADDED TO QUEUE|Biochemistry|
+2026-12-09 09:58:00 AM :|V25CS13A19|BOOK ISSUE|Artificial Intelligence|
+2026-12-09 09:29:00 AM :|V25CS03A11|ADDED TO QUEUE|Power Systems|
+2026-12-08 17:35:00 PM :|V25CS20A11|ISSUED FROM QUEUE|Transportation Engineering|
+2026-12-08 17:30:00 PM :|V25CS12A11|ISSUED FROM QUEUE|Distributed Systems|
+2026-12-08 16:48:00 PM :|V25CS19A25|ISSUED FROM QUEUE|Pharmacology|
+2026-12-08 16:48:00 PM :|V25CS02A07|ADDED TO QUEUE|Solar Power Systems|
+2026-12-08 16:43:00 PM :|V25CS07A17|ISSUED FROM QUEUE|Human Computer Interaction|
+2026-12-08 16:33:00 PM :|V25CS17A20|BOOK RETURN|Satellite Communication|
+2026-12-08 16:28:00 PM :|V25CS26A01|BOOK ISSUE|Fluid Mechanics|
+2026-12-08 16:21:00 PM :|V25CS06A02|ADDED TO QUEUE|Bioinformatics|
+2026-12-08 16:18:00 PM :|V25CS02A08|ADDED TO QUEUE|Pathology|
+2026-12-08 16:16:00 PM :|V25CS25A08|ADDED TO QUEUE|Database Administration|
+2026-12-08 15:21:00 PM :|V25CS01A16|ADDED TO QUEUE|Microprocessors|
+2026-12-08 14:42:00 PM :|V25CS24A23|ISSUED FROM QUEUE|Concrete Technology|
+2026-12-08 14:26:00 PM :|V25CS11A11|BOOK ISSUE|Signals and Systems|
+2026-12-08 13:19:00 PM :|V25CS09A08|BOOK ISSUE|Digital Logic Design|
+2026-12-08 13:11:00 PM :|V25CS19A14|ISSUED FROM QUEUE|Machine Learning|
+2026-12-08 12:54:00 PM :|V25CS12A04|ADDED TO QUEUE|Renewable Energy|
+2026-12-08 12:22:00 PM :|V25CS26A09|ADDED TO QUEUE|Mechatronics|
+2026-12-08 10:51:00 AM :|V25CS29A27|ADDED TO QUEUE|Electronics Circuits|
+2026-12-08 10:42:00 AM :|V25CS07A21|BOOK ISSUE|Python Programming|
+2026-12-08 10:33:00 AM :|V25CS30A15|BOOK ISSUE|Digital Logic Design|
+2026-12-08 10:15:00 AM :|V25CS13A19|ADDED TO QUEUE|Aerospace Engineering|
+2026-12-08 10:05:00 AM :|V25CS27A03|BOOK ISSUE|Network Security|
+2026-12-08 09:26:00 AM :|V25CS12A22|BOOK RETURN|Ethical Hacking|
+2026-12-07 16:38:00 PM :|V25CS15A14|ADDED TO QUEUE|Image Processing|
+2026-12-07 16:21:00 PM :|V25CS06A12|ADDED TO QUEUE|Digital Logic Design|
+2026-12-07 16:06:00 PM :|V25CS14A12|ISSUED FROM QUEUE|Pathology|
+2026-12-07 15:45:00 PM :|V25CS21A14|ADDED TO QUEUE|Theory of Computation|
+2026-12-07 15:43:00 PM :|V25CS24A29|BOOK RETURN|Transportation Engineering|
+2026-12-07 15:43:00 PM :|V25CS04A16|ISSUED FROM QUEUE|Digital Electronics|
+2026-12-07 15:34:00 PM :|V25CS24A24|BOOK RETURN|Computational Biology|
+2026-12-07 15:21:00 PM :|V25CS18A15|ISSUED FROM QUEUE|Java Programming|
+2026-12-07 14:42:00 PM :|V25CS09A12|BOOK RETURN|Pharmacology|
+2026-12-07 14:13:00 PM :|V25CS15A11|ADDED TO QUEUE|Functional Programming|
+2026-12-07 13:48:00 PM :|V25CS27A14|ADDED TO QUEUE|Animation Techniques|
+2026-12-07 13:32:00 PM :|V25CS18A16|ISSUED FROM QUEUE|Artificial Intelligence|
+2026-12-07 13:29:00 PM :|V25CS28A10|BOOK RETURN|Natural Language Processing|
+2026-12-07 13:02:00 PM :|V25CS23A12|BOOK RETURN|Ethical Hacking|
+2026-12-07 12:45:00 PM :|V25CS23A13|ISSUED FROM QUEUE|Neural Networks|
+2026-12-07 12:11:00 PM :|V25CS26A23|ISSUED FROM QUEUE|Python Programming|
+2026-12-07 11:55:00 AM :|V25CS15A06|BOOK ISSUE|Internet of Things|
+2026-12-07 11:53:00 AM :|V25CS15A30|BOOK RETURN|Water Resources|
+2026-12-07 11:12:00 AM :|V25CS05A26|ADDED TO QUEUE|Workshop Technology|
+2026-12-07 11:10:00 AM :|V25CS06A27|BOOK RETURN|Digital Logic Design|
+2026-12-07 11:08:00 AM :|V25CS13A18|BOOK RETURN|Probability Theory|
+2026-12-07 10:14:00 AM :|V25CS27A30|BOOK ISSUE|Parallel Computing|
+2026-12-07 10:08:00 AM :|V25CS02A02|ADDED TO QUEUE|Statistics|
+2026-12-07 09:20:00 AM :|V25CS24A16|ISSUED FROM QUEUE|Natural Language Processing|
+2026-12-07 09:20:00 AM :|V25CS06A26|ISSUED FROM QUEUE|Animation Techniques|
+2026-12-07 09:18:00 AM :|V25CS20A10|ADDED TO QUEUE|Compiler Design|
+2026-12-07 09:16:00 AM :|V25CS18A04|ISSUED FROM QUEUE|Data Mining|
+2026-12-07 09:00:00 AM :|V25CS07A10|BOOK RETURN|Database Administration|
+2026-12-06 16:25:00 PM :|V25CS14A24|BOOK ISSUE|Electrical Machines|
+2026-12-06 15:44:00 PM :|V25CS16A10|ISSUED FROM QUEUE|Virtual Reality|
+2026-12-06 15:44:00 PM :|V25CS10A18|BOOK RETURN|Microcontrollers|
+2026-12-06 13:24:00 PM :|V25CS14A25|ADDED TO QUEUE|Biochemistry|
+2026-12-06 13:11:00 PM :|V25CS07A11|ISSUED FROM QUEUE|Microcontrollers|
+2026-12-06 12:44:00 PM :|V25CS08A19|ISSUED FROM QUEUE|Software Engineering|
+2026-12-06 12:21:00 PM :|V25CS25A06|BOOK ISSUE|Numerical Methods|
+2026-12-06 12:08:00 PM :|V25CS26A19|BOOK RETURN|Embedded Systems|
+2026-12-06 11:05:00 AM :|V25CS30A10|ADDED TO QUEUE|Assembly Language|
+2026-12-06 10:56:00 AM :|V25CS02A05|BOOK RETURN|Object Oriented Programming|
+2026-12-06 10:35:00 AM :|V25CS22A13|ADDED TO QUEUE|Cloud Computing|
+2026-12-06 10:27:00 AM :|V25CS28A04|BOOK RETURN|Network Security|
+2026-12-06 09:25:00 AM :|V25CS09A07|BOOK ISSUE|3D Modelling|
+2026-12-06 09:11:00 AM :|V25CS28A05|ISSUED FROM QUEUE|Embedded Systems|
+2026-12-05 16:04:00 PM :|V25CS22A08|ADDED TO QUEUE|Information Retrieval|
+2026-12-05 15:53:00 PM :|V25CS16A16|BOOK RETURN|Distributed Systems|
+2026-12-05 15:52:00 PM :|V25CS21A12|BOOK ISSUE|Biochemistry|
+2026-12-05 15:32:00 PM :|V25CS17A14|BOOK RETURN|Virtual Reality|
+2026-12-05 15:21:00 PM :|V25CS30A26|ADDED TO QUEUE|3D Modelling|
+2026-12-05 15:19:00 PM :|V25CS19A20|BOOK ISSUE|Transportation Engineering|
+2026-12-05 15:08:00 PM :|V25CS20A23|BOOK ISSUE|Machine Design|
+2026-12-05 14:51:00 PM :|V25CS04A15|BOOK ISSUE|Physics|
+2026-12-05 14:39:00 PM :|V25CS23A13|BOOK ISSUE|Analog Electronics|
+2026-12-05 13:28:00 PM :|V25CS04A15|ADDED TO QUEUE|Physiology|
+2026-12-05 13:01:00 PM :|V25CS27A22|ISSUED FROM QUEUE|Mechatronics|
+2026-12-05 12:51:00 PM :|V25CS14A28|BOOK ISSUE|Surveying|
+2026-12-05 12:38:00 PM :|V25CS26A12|BOOK RETURN|Genetic Engineering|
+2026-12-05 12:27:00 PM :|V25CS26A19|ADDED TO QUEUE|Parallel Computing|
+2026-12-05 12:17:00 PM :|V25CS11A11|BOOK ISSUE|Calculus|
+2026-12-05 11:07:00 AM :|V25CS22A28|BOOK ISSUE|Linear Algebra|
+2026-12-05 10:50:00 AM :|V25CS19A26|BOOK ISSUE|Antenna Theory|
+2026-12-05 09:57:00 AM :|V25CS26A15|ADDED TO QUEUE|Biochemistry|
+2026-12-05 09:48:00 AM :|V25CS25A06|ISSUED FROM QUEUE|Engineering Drawing|
+2026-12-05 09:11:00 AM :|V25CS09A23|ADDED TO QUEUE|Communication Systems|
+2026-12-05 09:05:00 AM :|V25CS08A22|BOOK ISSUE|Functional Programming|
+2026-12-04 16:17:00 PM :|V25CS24A19|ADDED TO QUEUE|Cyber Security|
+2026-12-04 16:01:00 PM :|V25CS20A29|ADDED TO QUEUE|Transportation Engineering|
+2026-12-04 15:54:00 PM :|V25CS26A18|ADDED TO QUEUE|Machine Learning|
+2026-12-04 15:44:00 PM :|V25CS08A10|ADDED TO QUEUE|Quantum Computing|
+2026-12-04 15:31:00 PM :|V25CS18A25|BOOK RETURN|Human Anatomy|
+2026-12-04 15:24:00 PM :|V25CS29A25|BOOK ISSUE|Functional Programming|
+2026-12-04 14:43:00 PM :|V25CS19A15|ISSUED FROM QUEUE|Database Administration|
+2026-12-04 14:07:00 PM :|V25CS24A18|BOOK RETURN|Microcontrollers|
+2026-12-04 13:43:00 PM :|V25CS25A24|BOOK RETURN|Irrigation Engineering|
+2026-12-04 13:27:00 PM :|V25CS16A01|ISSUED FROM QUEUE|Communication Systems|
+2026-12-04 13:14:00 PM :|V25CS26A07|BOOK RETURN|Operating Systems|
+2026-12-04 13:14:00 PM :|V25CS12A06|ADDED TO QUEUE|Data Structures|
+2026-12-04 11:55:00 AM :|V25CS09A02|ISSUED FROM QUEUE|Data Mining|
+2026-12-04 11:41:00 AM :|V25CS23A01|BOOK ISSUE|Data Warehousing|
+2026-12-04 11:35:00 AM :|V25CS03A06|BOOK ISSUE|Computer Vision|
+2026-12-04 11:09:00 AM :|V25CS03A10|BOOK ISSUE|Probability Theory|
+2026-12-04 10:49:00 AM :|V25CS21A02|BOOK ISSUE|Mobile App Development|
+2026-12-04 10:40:00 AM :|V25CS27A15|ADDED TO QUEUE|Organic Chemistry|
+2026-12-04 10:37:00 AM :|V25CS23A27|BOOK RETURN|Compiler Design|
+2026-12-04 10:17:00 AM :|V25CS29A15|BOOK RETURN|Object Oriented Programming|
+2026-12-04 09:39:00 AM :|V25CS05A08|BOOK RETURN|Quantum Computing|
+2026-12-03 16:06:00 PM :|V25CS28A01|ADDED TO QUEUE|Quantum Computing|
+2026-12-03 16:02:00 PM :|V25CS05A17|ADDED TO QUEUE|Cyber Security|
+2026-12-03 15:55:00 PM :|V25CS21A05|BOOK ISSUE|Quantum Computing|
+2026-12-03 15:41:00 PM :|V25CS04A27|ISSUED FROM QUEUE|Transportation Engineering|
+2026-12-03 15:11:00 PM :|V25CS24A17|ADDED TO QUEUE|Transportation Engineering|
+2026-12-03 13:57:00 PM :|V25CS01A02|ADDED TO QUEUE|Human Computer Interaction|
+2026-12-03 13:52:00 PM :|V25CS05A03|BOOK ISSUE|Control Systems|
+2026-12-03 13:28:00 PM :|V25CS29A23|ISSUED FROM QUEUE|Discrete Mathematics|
+2026-12-03 13:18:00 PM :|V25CS11A04|BOOK ISSUE|Statistics|
+2026-12-03 13:05:00 PM :|V25CS08A04|ISSUED FROM QUEUE|Surveying|
+2026-12-03 13:03:00 PM :|V25CS05A24|ISSUED FROM QUEUE|Workshop Technology|
+2026-12-03 12:24:00 PM :|V25CS23A05|BOOK RETURN|Embedded Systems|
+2026-12-03 12:06:00 PM :|V25CS05A09|BOOK RETURN|Power Electronics|
+2026-12-03 10:39:00 AM :|V25CS28A13|BOOK RETURN|Statistics|
+2026-12-03 10:18:00 AM :|V25CS17A22|ADDED TO QUEUE|Machine Learning|
+2026-12-03 09:17:00 AM :|V25CS28A05|BOOK RETURN|Renewable Energy|
+2026-12-03 09:05:00 AM :|V25CS24A17|BOOK RETURN|Big Data Analytics|
+2026-12-02 17:41:00 PM :|V25CS06A02|BOOK RETURN|Pathology|
+2026-12-02 17:32:00 PM :|V25CS07A29|ADDED TO QUEUE|Antenna Theory|
+2026-12-02 17:24:00 PM :|V25CS15A19|BOOK ISSUE|Operating System Design|
+2026-12-02 16:28:00 PM :|V25CS21A10|ADDED TO QUEUE|Concrete Technology|
+2026-12-02 16:01:00 PM :|V25CS24A18|BOOK ISSUE|Antenna Theory|
+2026-12-02 15:55:00 PM :|V25CS17A27|BOOK ISSUE|Inorganic Chemistry|
+2026-12-02 15:06:00 PM :|V25CS25A21|BOOK ISSUE|Ethical Hacking|
+2026-12-02 14:54:00 PM :|V25CS18A12|BOOK ISSUE|Functional Programming|
+2026-12-02 14:51:00 PM :|V25CS05A18|BOOK ISSUE|Concrete Technology|
+2026-12-02 14:38:00 PM :|V25CS05A03|BOOK RETURN|Mechatronics|
+2026-12-02 12:40:00 PM :|V25CS07A09|BOOK ISSUE|Signals and Systems|
+2026-12-02 12:29:00 PM :|V25CS23A09|ADDED TO QUEUE|Control Systems|
+2026-12-02 11:31:00 AM :|V25CS30A23|ADDED TO QUEUE|Numerical Methods|
+2026-12-02 11:17:00 AM :|V25CS15A29|BOOK RETURN|Animation Techniques|
+2026-12-02 10:30:00 AM :|V25CS15A25|ADDED TO QUEUE|Numerical Methods|
+2026-12-02 10:25:00 AM :|V25CS16A03|BOOK ISSUE|Chemistry|
+2026-12-02 10:15:00 AM :|V25CS29A18|BOOK RETURN|Natural Language Processing|
+2026-12-02 09:19:00 AM :|V25CS26A15|BOOK ISSUE|Structural Analysis|
+2026-12-01 16:58:00 PM :|V25CS03A28|ADDED TO QUEUE|Aerospace Engineering|
+2026-12-01 14:50:00 PM :|V25CS26A08|ADDED TO QUEUE|Algorithms|
+2026-12-01 14:32:00 PM :|V25CS03A10|ISSUED FROM QUEUE|Operating System Design|
+2026-12-01 13:46:00 PM :|V25CS10A27|ISSUED FROM QUEUE|Chemistry|
+2026-12-01 13:22:00 PM :|V25CS12A14|BOOK RETURN|Mobile App Development|
+2026-12-01 12:45:00 PM :|V25CS06A10|BOOK ISSUE|Solar Power Systems|
+2026-12-01 12:30:00 PM :|V25CS20A28|BOOK ISSUE|Distributed Systems|
+2026-12-01 10:15:00 AM :|V25CS21A22|ADDED TO QUEUE|Software Engineering|
+2026-12-01 09:58:00 AM :|V25CS20A24|ISSUED FROM QUEUE|Animation Techniques|
+2026-12-01 09:23:00 AM :|V25CS27A10|BOOK ISSUE|Microbiology|
