@@ -33,7 +33,8 @@ int book_id_ip_validation(const bdb* head, char* id)
         else
             *strchr(tmp, '\n') = '\0';
         toupper_string(tmp); // change small letters to capitals for uniformity
-        if (tmp[0] == 'B' && isdigit(tmp[1]) && isdigit(tmp[2]) && isdigit(tmp[3]) && tmp[4] == '\0') // must be B plus 3 digits, like B101
+        if (tmp[0] == 'B' && isdigit((unsigned char)tmp[1]) && isdigit((unsigned char)tmp[2]) && isdigit((unsigned char)tmp[3]) && tmp[4] == '\0')
+        // must be B plus 3 digits, like B101
         {
             if (id_dup_check(head, tmp))
             {
@@ -55,8 +56,7 @@ int book_id_ip_validation(const bdb* head, char* id)
 
 int student_id_ip_validation(char* id)
 {
-    int year, num1, num2, chars_read = 0;
-    char prefix, branch[3], mid_char, temp[20];
+    char temp[64];
     while (1)
     {
         printf(COL_YELLOW "Enter Student ID:" COL_RESET "\033[s\t\t(-1 to exit)\033[u");
@@ -69,16 +69,22 @@ int student_id_ip_validation(char* id)
         else
             clear_input_buffer();
         toupper_string(temp);
-        int matches = sscanf(temp, "%c%2d%2[A-Z]%2d%c%2d%n", &prefix, &year, branch, &num1, &mid_char, &num2, // split the ID into its parts: V, year, branch, number, letter, number
-                             &chars_read);
-        if (matches == 6 && prefix == 'V' && strlen(branch) == 2 && isalpha(mid_char) && temp[chars_read] == '\0') // all 6 parts read, and nothing extra was typed
+        if ((strlen(temp) < 11 && strlen(temp) > 7) && temp[0] == 'V' && isdigit((unsigned char)temp[1]) &&
+            isdigit((unsigned char)temp[2]) && isalpha((unsigned char)temp[3]) && isalpha((unsigned char)temp[4]) &&
+            isdigit((unsigned char)temp[5]))
         {
-            strcpy(id, temp);
-            return 1;
+            if ((isdigit((unsigned char)temp[6]) && isalpha((unsigned char)temp[7]) && isdigit((unsigned char)temp[8])
+                && (isdigit((unsigned char)temp[9]) || temp[9] == '\0')) || (isalpha((unsigned char)temp[6]) && ((
+                isdigit((unsigned char)temp[7]) && temp[8] == '\0') || (isdigit((unsigned char)temp[8]) && temp[9] ==
+                '\0'))))
+            {
+                strcpy(id, temp);
+                return 1;
+            }
         }
         printf(COL_RED "Invalid Student ID\n" COL_RESET);
         wait_for_enter();
-        printf("\033[s\r\033[J");
+        printf("\033[u\r\033[J");
     }
 }
 
@@ -109,7 +115,7 @@ void toupper_string(char* sample)
 {
     const int size = (int)strlen(sample);
     for (int i = 0; i < size; i++)
-        sample[i] = (char)toupper(sample[i]);
+        sample[i] = (char)toupper((unsigned char)sample[i]);
 }
 
 void logger(const int mode, char* id, const char* bookTitle)
@@ -126,7 +132,8 @@ void logger(const int mode, char* id, const char* bookTitle)
             : mode == ENQUEUE_LOG
             ? "ADDED TO QUEUE"
             : "ISSUED FROM QUEUE";
-    snprintf(buffer, sizeof(buffer), "%s|%s|%s|%s|", time_str, id, type, bookTitle); // join time, student, event, and book into one line
+    snprintf(buffer, sizeof(buffer), "%s|%s|%s|%s|", time_str, id, type, bookTitle);
+    // join time, student, event, and book into one line
     if (mode == DEQUEUE_LOG) // ID came from the queue, so free it here
     {
         free(id);
@@ -151,7 +158,8 @@ int my_strcasecmp(const char* a, const char* b)
 {
     for (; *a && *b; a++, b++)
     {
-        int d = tolower((unsigned char)*a) - tolower((unsigned char)*b); // compare one letter from each, capitals do not matter
+        int d = tolower((unsigned char)*a) - tolower((unsigned char)*b);
+        // compare one letter from each, capitals do not matter
         if (d)
             return d;
     }

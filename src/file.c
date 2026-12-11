@@ -12,45 +12,93 @@ static FILE *save_fptr = NULL, *temp_fptr = NULL; // save file and temp file
 
 void load_file(void)
 {
+    int recovered = 0;
     b_bdb temp_b_bdb;
     save_fptr = fopen("Library.savefile", "r"); // open the old save file to read
+    if (!save_fptr)
+    {
+        save_fptr = fopen(".Library_temp.savefile", "r"); // recovery
+        if (save_fptr) // check the temp file is not empty
+        {
+            fseek(save_fptr, 0, SEEK_END);
+            if (ftell(save_fptr) == 0) // empty temp file, so no data to recover
+            {
+                fclose(save_fptr);
+                save_fptr = NULL;
+            }
+            else
+            {
+                rewind(save_fptr);
+                recovered = 1;
+            }
+        }
+    }
     createLogger(); // make the empty log stack first
     if (save_fptr) // a save file was found
     {
         unsigned bookNum;
         if (fscanf(save_fptr, "%u\n", &bookNum) != 1)
-            bookNum = 0; // number could not be read, so start with none
+        {
+            fprintf(stderr, "Save file corrupted\n");
+            fclose(save_fptr);
+            exit(EXIT_FAILURE);
+        }
         for (unsigned i = 0; i < bookNum; i++)
         {
             if (fscanf(save_fptr, "%4[^\n]\n%99[^\n]\n%49[^\n]\n%u\n%u\n", temp_b_bdb.id, temp_b_bdb.title,
                        temp_b_bdb.author, &temp_b_bdb.tQty, &temp_b_bdb.aQty) != 5)
-                break;
+            {
+                fprintf(stderr, "Save file corrupted\n");
+                fclose(save_fptr);
+                exit(EXIT_FAILURE);
+            }
             bdb* temp_bdb = create_bdb(&temp_b_bdb); // make the book from the saved data
             unsigned qno;
             if (fscanf(save_fptr, "%u\n", &qno) != 1)
-                break;
+            {
+                fprintf(stderr, "Save file corrupted\n");
+                fclose(save_fptr);
+                exit(EXIT_FAILURE);
+            }
             for (unsigned j = 0; j < qno; j++)
             {
                 char temp_qid[11];
                 if (fscanf(save_fptr, "%10[^\n]\n", temp_qid) != 1)
-                    break;
+                {
+                    fprintf(stderr, "Save file corrupted\n");
+                    fclose(save_fptr);
+                    exit(EXIT_FAILURE);
+                }
                 enqueueBookQ(temp_bdb->queue, temp_qid);
             }
             add_bdb(temp_bdb); // insert the book in the list
         }
         unsigned stackNum;
         if (fscanf(save_fptr, "%u\n", &stackNum) != 1)
-            stackNum = 0; // number could not be read, so start with none
+        {
+            fprintf(stderr, "Save file corrupted\n");
+            fclose(save_fptr);
+            exit(EXIT_FAILURE);
+        }
         for (unsigned i = 0; i < stackNum; i++)
         {
             char temp_stackLog[200];
             if (fscanf(save_fptr, "%199[^\n]\n", temp_stackLog) != 1)
-                break;
+            {
+                fprintf(stderr, "Save file corrupted\n");
+                fclose(save_fptr);
+                exit(EXIT_FAILURE);
+            }
             pushLogger(temp_stackLog);
         }
         rev_stack(); // logs were saved newest-first, so turn the stack around
         fclose(save_fptr);
         save_fptr = NULL;
+        if (recovered && rename(".Library_temp.savefile", "Library.savefile") != 0)
+        {
+            perror("Recovery promotion failed");
+            exit(EXIT_FAILURE); // leave temp intact
+        }
     }
     temp_fptr = fopen(".Library_temp.savefile", "w"); // open the temp file now, and keep it open
     if (!temp_fptr) // no temp file, so nothing can be saved
@@ -71,7 +119,7 @@ void save_file_before_exit(void)
     bdb *temp_bdb = *head_ptr, *temp_bdb_ahead = 0;
     if (temp_bdb)
         temp_bdb_ahead = temp_bdb->next;
-    fprintf(temp_fptr, "%d\n", bookNum); // first line: how many books follow
+    fprintf(temp_fptr, "%u\n", bookNum); // first line: how many books follow
     for (unsigned i = 0; i < bookNum && temp_bdb; i++)
     {
         fprintf(temp_fptr, "%s\n%s\n%s\n%u\n%u\n%u\n", temp_bdb->id, temp_bdb->title, temp_bdb->author, temp_bdb->tQty,
@@ -101,14 +149,30 @@ void save_file_before_exit(void)
         free(temp_stackLog);
     }
     deleteLogger(); // free the log stack itself
-    fflush(temp_fptr); // push the last saved lines to the file
-    fclose(temp_fptr); // close the temp file
+    if (fflush(temp_fptr) != 0) // write fail check
+    {
+        perror("Save failed");
+        fclose(temp_fptr);
+        temp_fptr = NULL;
+        return;
+    }
+    if (fclose(temp_fptr) != 0) // close fail check
+    {
+        perror("Save failed");
+        temp_fptr = NULL;
+        return;
+    }
     temp_fptr = NULL; // temp file is closed now, so clearing dangling pointer
-    remove("Library.savefile"); // delete the old save file
-    rename(".Library_temp.savefile", "Library.savefile"); // temp file becomes the new save file
+    if (rename(".Library_temp.savefile", "Library.savefile") != 0)
+    {
+        remove("Library.savefile"); // delete the old save file (needed on Windows)
+        if (rename(".Library_temp.savefile", "Library.savefile") != 0) // rename still failed
+            perror("Save failed");
+    }
 }
 
-void save_file(void)//similar to above func, used for manual save in between program running, but keeps the db and stack memory intact
+void save_file(void)
+//similar to above func, used for manual save in between program running, but keeps the db and stack memory intact
 {
     if (!temp_fptr)
         return;
@@ -118,7 +182,7 @@ void save_file(void)//similar to above func, used for manual save in between pro
     bdb *temp_bdb = *head, *temp_bdb_ahead = 0;
     if (temp_bdb)
         temp_bdb_ahead = temp_bdb->next;
-    fprintf(temp_fptr, "%d\n", bookNum);
+    fprintf(temp_fptr, "%u\n", bookNum);
     for (unsigned i = 0; i < bookNum && temp_bdb; i++)
     {
         fprintf(temp_fptr, "%s\n%s\n%s\n%u\n%u\n%u\n", temp_bdb->id, temp_bdb->title, temp_bdb->author, temp_bdb->tQty,
@@ -144,22 +208,21 @@ void save_file(void)//similar to above func, used for manual save in between pro
         if (temp_stack->below)
             temp_stack = temp_stack->below;
     }
-    fflush(temp_fptr); // push the saved lines to the temp file
+    if (fflush(temp_fptr) != 0) // write failed, so do not save
+    {
+        perror("Manual save failed");
+        return;
+    }
     fclose(temp_fptr); // close the temp file, so it can be renamed
     temp_fptr = NULL; // temp file is closed now
-    if (rename(".Library_temp.savefile", "Library.savefile") != 0) // can be fail if there is already a file with new name
+    if (rename(".Library_temp.savefile", "Library.savefile") != 0)
+    // can be fail if there is already a file with new name
     {
         remove("Library.savefile"); // delete the old save file
         if (rename(".Library_temp.savefile", "Library.savefile") != 0)
         {
             perror("Manual save failed");
-            temp_fptr = fopen(".Library_temp.savefile", "w"); // open a fresh temp file, for the next save
-            if (!temp_fptr)
-            {
-                perror("Save file creation failed");
-                exit(EXIT_FAILURE);
-            }
-            return;
+            exit(EXIT_FAILURE);
         }
     }
     temp_fptr = fopen(".Library_temp.savefile", "w"); // open a fresh temp file, for the next save

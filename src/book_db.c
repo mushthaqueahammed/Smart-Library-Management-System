@@ -61,7 +61,7 @@ bdb* create_bdb(b_bdb* data)
         case 1:
             if (!data)
             {
-                printf(COL_YELLOW "Enter Book Title:" COL_RESET);
+                printf(COL_YELLOW "Enter Book Title:\033[s" COL_RESET);
                 if (!fgets(title_temp,TITLE_MAX,stdin)) // input ended(EOF)
                 {
                     free(new_bdb);
@@ -71,6 +71,13 @@ bdb* create_bdb(b_bdb* data)
                     *strchr(title_temp, '\n') = '\0';
                 else
                     clear_input_buffer();
+                if (title_temp[0] == '\0') // empty title check
+                {
+                    printf(COL_RED "Title cannot be empty\n" COL_RESET);
+                    wait_for_enter();
+                    printf("\033[u\r\033[J");
+                    continue; // stay
+                }
                 new_bdb->title = my_strdup(title_temp); // assign the title to db
             }
             else
@@ -87,7 +94,7 @@ bdb* create_bdb(b_bdb* data)
         case 2:
             if (!data)
             {
-                printf(COL_YELLOW "Enter Book Author:" COL_RESET);
+                printf(COL_YELLOW "Enter Book Author:\033[s" COL_RESET);
                 if (!fgets(author_temp,AUTHOR_MAX,stdin)) // input ended(EOF), so stop making this db
                 {
                     free(new_bdb->title);
@@ -98,6 +105,13 @@ bdb* create_bdb(b_bdb* data)
                     *strchr(author_temp, '\n') = '\0';
                 else
                     clear_input_buffer();
+                if (author_temp[0] == '\0') // empty author check
+                {
+                    printf(COL_RED "Author cannot be empty\n" COL_RESET);
+                    wait_for_enter();
+                    printf("\033[u\r\033[J");
+                    continue; // stay
+                }
                 new_bdb->author = my_strdup(author_temp); // assign the author to db
             }
             else
@@ -212,7 +226,7 @@ void display_bdb(const int mode, const int sel_mode)
     char temp_str[51] = {0}, temp_buffer[64] = {0};
     if (mode == SEARCH_MODE)
     {
-        printf(COL_YELLOW "Enter Book ID\\TITLE:" COL_RESET);
+        printf(COL_YELLOW "Enter Book ID/TITLE:" COL_RESET);
         if (!fgets(temp_str, 51,stdin))
             return;
         if (strchr(temp_str, '\n'))
