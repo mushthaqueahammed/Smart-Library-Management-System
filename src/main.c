@@ -13,7 +13,7 @@ int main(void)
     load_file(); // read the saved books and logs first
     while (1) // show the menu again and again
     {
-        printf("\033[H\033[J"); // clear the screen
+        printf("\033[H\033[2J\033[3J"); // clear the screen
         for (int i = 0; i < 124; i++)
             putchar('*');
         printf("\n*" COL_TITLE "%48sLIBRARY MANAGEMENT SYSTEM%49s" COL_RESET "*\n", "", "");
@@ -32,7 +32,7 @@ int main(void)
         if (!strchr(temp_buffer, '\n'))
             clear_input_buffer();
         int option = atoi(temp_buffer); //invalid input, returns 0, can be caught with default
-        printf("\033[12F\033[J");
+        printf("\033[13F\033[J");
         switch (option)
         {
         case 1: add_bdb(NULL); // add a new book
